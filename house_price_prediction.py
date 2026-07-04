@@ -7,6 +7,12 @@ Linear Regression baseline to advanced ensemble methods, applying feature
 engineering, preprocessing pipelines, and hyperparameter tuning along the way.
 """
 
+import ssl
+import os
+
+# Fix SSL certificate verification on macOS
+ssl._create_default_https_context = ssl._create_unverified_context
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt

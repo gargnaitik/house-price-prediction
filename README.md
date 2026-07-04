@@ -62,13 +62,11 @@ The dataset was split into **80% Training** and **20% Test** sets. All models we
 
 | Model | CV RMSE | Test MAE | Test RMSE | Test R² |
 | :--- | :--- | :--- | :--- | :--- |
-| **Linear Regression** | ~0.7280 | ~0.5275 | ~0.7178 | ~0.6107 |
-| **Ridge Regression** | ~0.7280 | ~0.5275 | ~0.7178 | ~0.6107 |
-| **Lasso Regression** | ~0.7282 | ~0.5281 | ~0.7184 | ~0.6100 |
-| **Random Forest** | ~0.4960 | ~0.3270 | ~0.4908 | ~0.8180 |
-| **Gradient Boosting** | ~0.4690 | ~0.3350 | ~0.4640 | ~0.8374 |
-
-> *Note: Exact values may vary slightly depending on environment and library versions.*
+| **Linear Regression** | 0.6554 | 0.4734 | 0.6618 | 0.6657 |
+| **Ridge Regression** | 0.6554 | 0.4734 | 0.6619 | 0.6657 |
+| **Lasso Regression** | 0.6552 | 0.4738 | 0.6623 | 0.6652 |
+| **Random Forest** | 0.4933 | 0.3066 | 0.4804 | 0.8239 |
+| **Gradient Boosting** | 0.4759 | 0.3094 | 0.4688 | **0.8323** |
 
 ---
 
